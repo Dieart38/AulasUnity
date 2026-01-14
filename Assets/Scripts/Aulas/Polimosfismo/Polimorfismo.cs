@@ -10,7 +10,7 @@ public class Polimorfismo : MonoBehaviour
 
 public class MyCharacter : Polimorfismo
 {
-    public string name;
+    public string nome;
     public int level;
     public float health;
 
